@@ -1,6 +1,5 @@
 # Polyomino
 
-# Grain Bau
 ![Title picture. A tetromino covers fiducial markers on a grid surrounded by other polyominoes.](img/Title.png "Polyominos on the AprilTag grid").
 
 The polyomino interface is a pitch lattice exploration interface combining object detection with haptic elements. It uses fiducial markers, the   [AprilTag markers](https://april.eecs.umich.edu/software/apriltag), to represent a square pitch lattice. Covering these markers, intended to be done using polyominos, one can send the pitch information of the covered cells to a Csound script for sonification.
